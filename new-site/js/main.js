@@ -96,16 +96,8 @@
   /* ---------- statement: down through the stone ---------- */
   const stSec = $(".statement"), strata = $(".strata"), drop = $(".drop");
   const NS = "http://www.w3.org/2000/svg";
-  const wave = (y, amp, seed) => {
-    let d = `M -20 ${y}`;
-    for (let x = -20; x < 1460; x += 240) {
-      const a = amp * Math.sin(seed + x / 190), b = amp * Math.cos(seed * 1.7 + x / 150);
-      d += ` C ${x + 80} ${(y + a).toFixed(1)}, ${x + 160} ${(y + b).toFixed(1)}, ${x + 240} ${y}`;
-    }
-    return d;
-  };
   const mk = (d, cls) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); p.setAttribute("class", cls); strata.appendChild(p); return p; };
-  const layers = [110, 230, 345, 470, 590, 710, 815].map((y, i) => mk(wave(y, 16 + (i % 3) * 9, i * 1.3), "layer"));
+  const layers = [];
   const trail = mk(((X, A) => `M ${X} -20 C ${X - A} 120, ${X + A * 1.2} 200, ${X + 10} 330 S ${X - A * 1.4} 520, ${X} 620 S ${X + A * 1.2} 800, ${X + 10} 930`)(innerWidth < 700 ? 1385 : 1290, innerWidth < 700 ? 22 : 50), "trail");
   const lens = [...layers, trail].map(p => p.getTotalLength());
   [...layers, trail].forEach((p, i) => { p.style.strokeDasharray = lens[i]; p.style.strokeDashoffset = lens[i]; });
@@ -158,6 +150,7 @@
     const pt = trail.getPointAtLength(lens[layers.length] * tp);
     drop.style.transform = `translate(${(pt.x / 1440 * strata.clientWidth).toFixed(1)}px, ${(pt.y / 900 * strata.clientHeight).toFixed(1)}px)`;
     drop.classList.toggle("is-on", !calm && tp > 0 && tp < 1);
+    stSec.style.setProperty("--rise", calm ? 1 : clamp((sp - .55) / .35).toFixed(3));
 
     // bottles rise into place one after another
     const rise = calm ? 1 : progress(stage, .95, .55);
