@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nifty — Natural Mineral Water</title>
+  <meta name="claude:search" content="A light, editorial brand website for Nifty natural mineral water from Portugal, sold in the UAE. A giant rounded wordmark with a mountain river photo that scrolls inside the letters opens the page, followed by the story of the source, a four-stop journey from mountain to table, a size picker that zooms into the real product photo, lifestyle photography and an order form. Cream, sage and forest green; a premium bottled-water landing page." />
+  <meta name="description" content="Nifty natural mineral water, drawn from the mountains of Portugal and delivered across the United Arab Emirates." />
+  <meta name="theme-color" content="#F5F4EA" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="Nifty home">nifty<sup>®</sup></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#source">The source</a>
+      <a href="#journey">Journey</a>
+      <a href="#sizes">Sizes</a>
+      <a href="#life">Lifestyle</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#order" class="btn btn--dark btn--sm nav__cta">Order Nifty</a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <div class="drawer" aria-hidden="true">
+    <a href="#source">The source</a><a href="#journey">Journey</a><a href="#sizes">Sizes</a><a href="#life">Lifestyle</a><a href="#faq">FAQ</a><a href="#order">Order Nifty</a>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero__kicker rv">Natural Mineral Water · Portugal</p>
+      <h1 class="hero__word" aria-label="Nifty"><span class="hero__fill">nifty</span></h1>
+      <div class="hero__base">
+        <h2 class="hero__title rv">Drawn from the mountains of Portugal.<br/>Poured across the Emirates.</h2>
+        <div class="hero__side rv">
+          <p>Born as rain and snowmelt on protected mountain slopes, filtered slowly through rock and bottled where it rises.</p>
+          <div class="hero__cta">
+            <a href="#order" class="btn btn--dark">Order Nifty</a>
+            <a href="#source" class="btn btn--line">Discover the source</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement">
+      <div class="statement__pin">
+        <svg class="strata" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <span class="drop" aria-hidden="true"></span>
+        <div class="wrap">
+          <p class="statement__text" data-words>Long before it reaches your glass, Nifty spends its time underground, moving slowly through the stone of Portugal's mountains. The rock filters it and imbues it with a gentle balance of natural minerals. We simply bottle it where it rises, and leave the rest to nature.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOURCE: one large photograph -->
+    <section class="source" id="source">
+      <div class="source__media">
+        <img src="assets/img/spring-river.jpg" alt="A clear mountain river running over rocks beneath snow-capped peaks" loading="lazy" data-parallax />
+      </div>
+      <div class="wrap source__wrap">
+        <div class="source__card rv">
+          <p class="eyebrow">The source</p>
+          <h2 class="h2">Where the mountains keep their water.</h2>
+          <p>High in Portugal's verdant mountains, far above the valleys, the loudest sound is the susurrus of snowmelt running over stone. This protected landscape is where every bottle of Nifty begins.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="journey" id="journey">
+      <div class="wrap">
+        <div class="head">
+          <p class="eyebrow rv">The journey</p>
+          <h2 class="h2 rv">From the source to your table.</h2>
+        </div>
+        <ol class="journey__list"></ol>
+      </div>
+    </section>
+
+    <!-- SIZES -->
+    <section class="sizes" id="sizes">
+      <div class="wrap sizes__grid">
+        <figure class="stage" aria-label="The Nifty range: 0.33L, 0.5L and 1.5L bottles">
+          <div class="stage__row"></div>
+          <figcaption class="stage__tag"></figcaption>
+        </figure>
+        <div class="sizes__copy">
+          <p class="eyebrow rv">The range</p>
+          <h2 class="h2 rv">One source. Three sizes.</h2>
+          <p class="sizes__intro rv">Every bottle has the same diamond-cut body that catches the light, a grip that sits naturally in the hand and a label that shows where it all begins. Inside, the water stays limpid and cool, just as it left the source.</p>
+          <div class="sizes__list" role="tablist" aria-label="Choose a size"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIFESTYLE -->
+    <section class="life" id="life">
+      <div class="wrap">
+        <div class="head head--split">
+          <div>
+            <p class="eyebrow rv">Everyday</p>
+            <h2 class="h2 rv">Made for the way you live.</h2>
+          </div>
+          <p class="rv">Good water is the sine qua non of a good day. Reach for it at dawn on the trail, carry it with élan on the track, and keep it close through long, halcyon afternoons at home.</p>
+        </div>
+        <div class="life__grid">
+          <figure class="photo photo--hiker rv">
+            <img src="assets/img/hiker.jpg" alt="A hiker drinking Nifty on a green mountain trail" loading="lazy" />
+            <figcaption>On the trail</figcaption>
+          </figure>
+          <figure class="photo photo--athlete rv">
+            <img src="assets/img/athlete.jpg" alt="A runner holding a bottle of Nifty on an athletics track" loading="lazy" />
+            <figcaption>On the track</figcaption>
+          </figure>
+          <figure class="photo photo--video rv">
+            <video src="assets/video/lifestyle.mp4" muted loop playsinline preload="metadata" aria-label="Lifestyle film of an outdoor walk"></video>
+            <figcaption>On the move</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMISES -->
+    <section class="promises" aria-label="Our promises">
+      <div class="wrap promises__row">
+        <div class="rv"><h3>Protected source</h3><p>Drawn from protected mountain surroundings in Portugal.</p></div>
+        <div class="rv"><h3>Naturally mineral</h3><p>Its minerals come from the rock. Nothing is added.</p></div>
+        <div class="rv"><h3>Bottled at source</h3><p>Sealed where it rises, so its character stays intact.</p></div>
+        <div class="rv"><h3>Across the UAE</h3><p>For homes, offices and businesses in all seven Emirates.</p></div>
+      </div>
+    </section>
+
+    <!-- ORDER -->
+    <section class="order" id="order">
+      <div class="wrap order__grid">
+        <div class="order__copy">
+          <p class="eyebrow eyebrow--light rv">Order &amp; partnerships</p>
+          <h2 class="h2 h2--light rv">Bring Nifty home.</h2>
+          <p class="rv">Regular delivery for your home, a steady supply for your office, or a partnership for your hotel, restaurant, café or store. Tell us what you need and our UAE team will get back to you.</p>
+          <ul class="order__facts rv">
+            <li><span>Sizes</span>0.33L · 0.5L · 1.5L</li>
+            <li><span>Serving</span>All seven Emirates</li>
+            <li><span>Online</span>niftywater.ae</li>
+          </ul>
+        </div>
+        <form class="form rv" novalidate>
+          <div class="seg" role="radiogroup" aria-label="Enquiry for">
+            <label><input type="radio" name="type" value="Home" checked /><span>Home</span></label>
+            <label><input type="radio" name="type" value="Office" /><span>Office</span></label>
+            <label><input type="radio" name="type" value="Business" /><span>Business</span></label>
+          </div>
+          <label class="in"><input name="name" placeholder=" " autocomplete="name" /><span>Full name</span></label>
+          <div class="in-row">
+            <label class="in"><input name="phone" type="tel" placeholder=" " autocomplete="tel" /><span>Phone</span></label>
+            <label class="in"><input name="email" type="email" placeholder=" " autocomplete="email" /><span>Email</span></label>
+          </div>
+          <div class="in-row">
+            <label class="in in--select"><select name="emirate"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>Ajman</option><option>Ras Al Khaimah</option><option>Fujairah</option><option>Umm Al Quwain</option></select><span>Emirate</span></label>
+            <label class="in in--select"><select name="size"><option>0.33L</option><option selected>0.5L</option><option>1.5L</option><option>Mixed</option></select><span>Preferred size</span></label>
+          </div>
+          <label class="in"><textarea name="message" rows="3" placeholder=" "></textarea><span>Anything else we should know?</span></label>
+          <button class="btn btn--gold btn--block" type="submit">Send request</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__grid">
+        <div>
+          <p class="eyebrow rv">Questions</p>
+          <h2 class="h2 rv">Good to know.</h2>
+        </div>
+        <div class="faq__list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__top">
+        <p class="foot__line">Natural mineral water from Portugal,<br/>for everyday life in the UAE.</p>
+        <nav class="foot__nav" aria-label="Footer"><a href="#source">The source</a><a href="#journey">Journey</a><a href="#sizes">Sizes</a><a href="#life">Lifestyle</a><a href="#order">Order</a><a href="#faq">FAQ</a></nav>
+      </div>
+      <p class="foot__word" aria-hidden="true">nifty</p>
+      <div class="foot__base"><span>© <span data-year></span> Nifty Waters</span><span>niftywater.ae</span><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
